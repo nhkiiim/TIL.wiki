@@ -5,3 +5,5 @@ Welcome to the code-repository wiki!
 ### [JavaScript](https://github.com/nhkiiim/code-repository/wiki/JS)
 
 ### [DB](https://github.com/nhkiiim/code-repository/wiki/DB)
+
+### [Dictionary](https://github.com/nhkiiim/code-repository/wiki/Dictionary)
