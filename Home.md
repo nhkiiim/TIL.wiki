@@ -6,4 +6,6 @@ Welcome to the code-repository wiki!
 
 ### [DB](https://github.com/nhkiiim/code-repository/wiki/DB)
 
+### [Web](https://github.com/nhkiiim/code-repository/wiki/Web)
+
 ### [etc.](https://github.com/nhkiiim/code-repository/wiki/etc.)
