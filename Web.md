@@ -7,3 +7,4 @@
 
 ### Nginx 가이드
 - http://nginx.org/en/docs/beginners_guide.html
+- https://dkswnkk.tistory.com/513
