@@ -7,3 +7,6 @@
 
 ### Eclipse .project 파일
 - https://help.eclipse.org/latest/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Freference%2Fmisc%2Fproject_description_file.html
+
+### Nexus 레퍼런스
+- https://help.sonatype.com/repomanager3
