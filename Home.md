@@ -9,3 +9,5 @@ Welcome to the code-repository wiki!
 ### [Web](https://github.com/nhkiiim/code-repository/wiki/Web)
 
 ### [etc.](https://github.com/nhkiiim/code-repository/wiki/etc.)
+
+### [Tip](https://github.com/nhkiiim/code-repository/wiki/Tip)
