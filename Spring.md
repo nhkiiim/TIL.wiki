@@ -6,5 +6,6 @@
 ### 멀티 모듈
 - https://techblog.woowahan.com/2637/
 
-### 개발환경에 따른 설정값 로딩 (spring.profiles.active)
+### Spring boot 외부에서 설정 주입하기 (spring.profiles.active)
 - https://lejewk.github.io/springboot-gradle-spring-profiles-active/
+- https://www.latera.kr/reference/java/2019-09-29-spring-boot-config-externalize/
