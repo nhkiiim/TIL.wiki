@@ -6,5 +6,5 @@
 ### 멀티 모듈
 - https://techblog.woowahan.com/2637/
 
-### 개발환경에 따른 설정값 로딩
+### 개발환경에 따른 설정값 로딩 (spring.profiles.active)
 - https://lejewk.github.io/springboot-gradle-spring-profiles-active/
