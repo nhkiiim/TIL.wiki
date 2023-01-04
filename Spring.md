@@ -9,3 +9,6 @@
 ### Spring boot 외부에서 설정 주입하기 (spring.profiles.active)
 - https://lejewk.github.io/springboot-gradle-spring-profiles-active/
 - https://www.latera.kr/reference/java/2019-09-29-spring-boot-config-externalize/
+
+### Spring Boot 배너 글자 생성 사이트
+- https://devops.datenkollektiv.de/banner.txt/index.html
