@@ -12,3 +12,6 @@
 
 ### Spring Boot 배너 글자 생성 사이트
 - https://devops.datenkollektiv.de/banner.txt/index.html
+
+### Jasypt
+- http://www.jasypt.org/
