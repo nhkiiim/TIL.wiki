@@ -10,7 +10,7 @@ Welcome to the code-repository wiki!
 
 ### [Web](https://github.com/nhkiiim/code-repository/wiki/Web)
 
-### [HTML CSS](https://github.com/nhkiiim/code-repository/wiki/HTML-CSS)
+### [HTML/CSS](https://github.com/nhkiiim/code-repository/wiki/HTML-CSS)
 
 ### [etc.](https://github.com/nhkiiim/code-repository/wiki/etc.)
 
