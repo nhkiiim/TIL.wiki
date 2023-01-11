@@ -16,4 +16,4 @@
 - https://velog.io/@chaerim1001/Keycloak-docker-compose-사용해서-이미지-묶기
 
 ### 윈도우 10 파일 삭제 관리자 권한
-- https://c0mp.tistory.com/512
+- https://forbes.tistory.com/1070
