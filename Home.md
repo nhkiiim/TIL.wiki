@@ -16,4 +16,3 @@ Welcome to the code-repository wiki!
 
 ### [etc.](https://github.com/nhkiiim/code-repository/wiki/etc.)
 
-### [Tip](https://github.com/nhkiiim/code-repository/wiki/Tip)
